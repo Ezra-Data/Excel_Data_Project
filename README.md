@@ -1,0 +1,1 @@
+This project demonstrates practical data analysis skills using Excel, including data cleaning, pivot analysis, and dashboard development. It highlights how demographic and economic factors influence consumer purchasing behavior.
